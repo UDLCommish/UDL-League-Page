@@ -7,13 +7,10 @@ export const enableBlog = false; // requires VITE_CONTENTFUL_ACCESS_TOKEN and VI
 
 /*   STEP 2   */
 export const homepageText = `
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-  <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-  <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-  <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-`;
+  <p>Founded in 2025 by Commissioners Coy and Josh, the United Dynasty League (UDL) represents a commitment to competitive excellence and long-term strategy in fantasy football. Built on the dynasty format with superflex and tiered PPR scoring, the league challenges its twelve members to balance immediate success with sustained roster building. Every decision — from draft picks to trades — carries weight across seasons, ensuring that victory is earned through foresight, discipline, and resilience.</p>
+  <p>The inaugural season features twelve distinguished franchises: Coy’s Bazooka Sharks, Gabe B.’s Myrtle Beach Mermen, Gabe C.’s Frodo Bagchasers, Hailey’s X&Ovarees, Jackson F.’s The Edgehogs, Jackson S.’s SixtyNiners, Joe’s The Autizmos, Josh’s Metal Men, Mason’s THE Mighty Mice, Matt’s War Cry, Riley’s Guinness Goblins, and Scott’s Mose Schrute. Together, these teams form the foundation of the UDL, each bringing unique identity, competitive spirit, and a drive to etch their names into league history.</p>
+  <p>The UDL is more than a game — it is a dynasty. With its official structure, dedicated commissioners, and a roster of committed owners, the league stands as a model of organization and tradition. As seasons unfold, rivalries will deepen, legacies will be forged, and champions will rise. The United Dynasty League is where fantasy football becomes timeless.</p>
+`
 
 /*   STEP 3   */
 /*
